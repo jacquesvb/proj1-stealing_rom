@@ -1,0 +1,1 @@
+How the VIC-II treats text and sprites differently, how to bank in the character ROM without crashing, and how to move a sprite smoothly across the full 320-pixel screen.
