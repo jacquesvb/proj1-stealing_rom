@@ -1,0 +1,13 @@
+{
+    "name": "stealing_rom",
+    "description": "Project stealing_rom",
+    "toolkit": "kick",
+    "sources": [
+        "src/main.asm"
+    ],
+    "build": "debug",
+    "definitions": [],
+    "includes": [],
+    "args": [],
+    "compiler": ""
+}
